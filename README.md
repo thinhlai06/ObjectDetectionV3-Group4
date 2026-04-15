@@ -13,9 +13,9 @@ Ngoài API nội bộ của nhóm, dự án cũng định hướng tích hợp v
 | STT | Họ và tên | Mã sinh viên | Vai trò |
 |---|---|---|---|
 | 1 | Lại Văn Thịnh | DTC245340002 | Cung cấp API cho dự án(Web app API) |
-| 2 | Nguyễn Văn Tuân |  |  |
+| 2 | Nguyễn Văn Tuân | DTC235180186 | Huấn luyện mô hình object detection với YOLOv8n để gọi/ trả về ảnh qua API từ ASP .NET qua model nhận diện |
 | 3 | Trần Thùy Duyên |  |  |
-| 4 | Lưu Hồng Sơn |  |  |
+| 4 | Lưu Hồng Sơn | DTC235210050 | Sử dụng API bên ngoài cho dự án (Fruityvice API) |
 
 ## 4. Công nghệ sử dụng
 - C#
