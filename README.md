@@ -14,7 +14,7 @@ Ngoài API nội bộ của nhóm, dự án cũng định hướng tích hợp v
 |---|---|---|---|
 | 1 | Lại Văn Thịnh | DTC245340002 | Cung cấp API cho dự án(Web app API) |
 | 2 | Nguyễn Văn Tuân |  |  |
-| 3 | Trần Thùy Duyên |  |  |
+| 3 | Trần Thùy Duyên | DTC235210012 |Sử dụng API từ nguồn khác(Roboflow API)  |
 | 4 | Lưu Hồng Sơn |  |  |
 
 ## 4. Công nghệ sử dụng
